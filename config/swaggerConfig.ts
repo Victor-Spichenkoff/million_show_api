@@ -2,9 +2,9 @@ import { INestApplication } from '@nestjs/common';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 
 const config = new DocumentBuilder()
-  .setTitle('Cats example')
-  .setDescription('The cats API description')
-  .setVersion('1.0')
+  .setTitle('Million Show API')
+  .setDescription('Example API with all endpoints needed to create a questions games')
+  .setVersion('1.2')
   .addBearerAuth()
   .build();
 

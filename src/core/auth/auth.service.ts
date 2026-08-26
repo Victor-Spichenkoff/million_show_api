@@ -25,7 +25,6 @@ export class AuthService {
         try {
             const finalUser = await this._userRepo.save(createAuthDto)
             return await this.login(finalUser)
-            // return finalUser.userName//don't use it, I guess
         } catch (error) {
             if (error.code === 'SQLITE_CONSTRAINT' || error.code === '23505')
                 throw new BadRequestException(

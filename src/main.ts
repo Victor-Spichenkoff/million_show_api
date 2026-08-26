@@ -32,8 +32,7 @@ async function bootstrap() {
   })
 
   await app.listen(port)
-  console.log("ENV -> " + process.env.ENV_NAME)
-  console.log("DB: " + process.env.DB_PATH)
+
   console.log("Rodando em: http://localhost:" + port + "/swagger")
 }
 

@@ -82,7 +82,6 @@ async function createAndPlay(name: string) {
             }
 
             // in case it don't auto-create
-
             try {
                 await axios.get(`${baseUrl}/match/${i}`)
             } catch {}
