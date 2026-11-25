@@ -1,3 +1,9 @@
+# Disclaimer
+- Everything here is my personal notes while writing the code. Use it to know more about how a dev thinks.
+- Tudo nesta pasta eu utilizei para organizar meu pensamento. Sinta-se livre parar ver como um dev pensa.
+
+
+
 # FOR PRODUCTION
 - Delete history id: 114, 125; Points: 47
 

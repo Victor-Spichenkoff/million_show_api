@@ -1,7 +1,7 @@
 import { NestFactory } from '@nestjs/core'
 import { AppModule } from './app.module'
 import * as process from 'node:process'
-import { configureSwagger } from '../config/swaggerConfig'
+import { configureSwagger } from 'config/swaggerConfig'
 import { PipeValidationConfig } from 'config/validationConfig'
 import { ValidationPipe } from '@nestjs/common'
 import { CustomBadRequestFilter } from 'global/error400Filter'
@@ -36,4 +36,4 @@ async function bootstrap() {
   console.log("Rodando em: http://localhost:" + port + "/swagger")
 }
 
-bootstrap()
+bootstrap().then(_ => {})

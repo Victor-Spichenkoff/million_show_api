@@ -109,7 +109,6 @@ const match: Match = {
   "halfHalf": 1,
   "universitary": 2,
   "questionIndex": 0,
-  // "startDate":  Number(new Date("2025-04-09T14:24:41.000Z")),
   "startDate": Number(new Date("2025-04-18T00:29:41.000Z")),
   "wrongPrize": 0,
   "stopPrize": 0,
@@ -117,23 +116,3 @@ const match: Match = {
   "questionState": "waiting",
   historic: new Historic()
 }
-// const = match: Match = {
-//   "id": 20,
-//   "state": "playing",
-//   "hintState": "none",
-//   "skips": 2,
-//   "halfHalf": 1,
-//   "universitary": 2,
-//   "questionIndex": 1,
-//   "startDate": Number(new Date("2025-04-09T14:24:41.000Z")),
-//   "wrongPrize": 0,
-//   "stopPrize": 0,
-//   "nextPrize": 1000,
-//   "questionState": "answered",
-//   historic: new Historic()
-// }
-
-
-// for (let f of [...prizes, 1_000_000]) {
-//   console.log(`${f} -> ` + getTriangularWithPrizes(f));
-// }

@@ -2,15 +2,35 @@
 <h2>An API documented to help frontend developers</h2>
 <hr />
 
-<h1>Why?</h1>
-<p>This API has everything documented and use <strong>swagger</strong> to help undertand and create the anything else</p>
+<h1>What's this?</h1>
+<p>Is's an API build to help developers create their own frontends based on an already made backend.</p>
+<p>This API has everything documented and use <strong>swagger</strong> to help understand and create the anything else</p>
 <p>You're free to clone an use it to build your own frontend, but you must give the credits explicit on the website/app. Use <strong>Victor Spichenkoff</strong></p>
+
+
+<h1>Run locally</h1>
+Clone the repository
+
+```
+git clone https://github.com/Victor-Spichenkoff/million_show_api.git
+```
+Download the packages
+
+```
+npm i
+```
+Run in development mode
+```
+npm run dev
+```
+
+If you find any bug or has a suggestions, check de issues on GitHub: [issues](https://github.com/Victor-Spichenkoff/million_show_api.git)
 
 <h1>Game</h1>
 <ul>
   <li>It's a game with 16 question, the last one worth 1 million</li>
-  <li>Player has some helps, such as universitaries option and skip</li>
-  <li>At any moment, thre's the option to stop and ensure a minimum prize</li>
+  <li>Player has some helps, such as universitaries and skip</li>
+  <li>At any moment, three's the option to stop and ensure a minimum prize</li>
 </ul>
 
 <h1>Structure</h1>
