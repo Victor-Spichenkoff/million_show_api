@@ -1,4 +1,4 @@
-import {Controller, Get, Post, Body, Patch, Param, Delete, UseGuards} from '@nestjs/common';
+import {Controller, Get, Post, Body, UseGuards} from '@nestjs/common';
 import { AuthService } from './auth.service';
 import { SignInDto } from './dto/signin.dto';
 import { SignupDto } from './dto/signup.dto';
@@ -6,7 +6,6 @@ import {JwtAuthGuard} from "./guards/jwt-auth.guard";
 import {ApiBearerAuth} from "@nestjs/swagger";
 import {Roles} from "../../../decorators/roles.decorator";
 import {RolesGuard} from "./guards/roles.guard";
-import {Sleep} from "helpers/time";
 
 @ApiBearerAuth()
 @Controller('auth')
