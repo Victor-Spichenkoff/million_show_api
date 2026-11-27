@@ -1,5 +1,5 @@
 # Short exit
-- Use the erroe filter inside global/shortErrorFilter
+- Using the error filter inside global/shortErrorFilter
 ```
 {
   "message": "Password must be between 4 and 12 characters",

@@ -1,11 +1,14 @@
 # Calc
+Each part of the game will give an amount of points. The sum of points will be the final score.
+
 ## HINT
+The more hints you don't use, the higher your final score
 - Skip -> 100, 50 or 0
 - half -> 70 or 0
 - univer -> 50, 25 or 0
 
 ## Correct answers
-- Base on final prize:
+Based on final prize:
 - 0 -> 0
 - 1000 -> 1
 - 2000 -> 1
