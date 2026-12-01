@@ -28,5 +28,5 @@ beforeAll(async () => {
     server = setupServer
     
     //test itself
-}
+})
 ````

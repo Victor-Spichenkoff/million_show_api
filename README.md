@@ -14,6 +14,10 @@ Clone the repository
 ```
 git clone https://github.com/Victor-Spichenkoff/million_show_api.git
 ```
+```
+cd ./million_show_api   
+```
+
 The project uses `yarn`, but you can use `npm`
 
 Download the packages

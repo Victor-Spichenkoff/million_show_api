@@ -1,3 +1,4 @@
+import {configDotEnvFile, Env} from "config/dotenv";
 import { NestFactory } from '@nestjs/core'
 import { AppModule } from './app.module'
 import * as process from 'node:process'
@@ -5,7 +6,6 @@ import { configureSwagger } from 'config/swaggerConfig'
 import { PipeValidationConfig } from 'config/validationConfig'
 import { ValidationPipe } from '@nestjs/common'
 import { CustomBadRequestFilter } from 'global/error400Filter'
-import {configDotEnvFile, Env} from "config/dotenv";
 
 
 configDotEnvFile()//multi-file
