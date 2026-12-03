@@ -6,7 +6,7 @@ import { configureSwagger } from 'config/swaggerConfig'
 import { PipeValidationConfig } from 'config/validationConfig'
 import { ValidationPipe } from '@nestjs/common'
 import { CustomBadRequestFilter } from 'global/error400Filter'
-
+import "/src/seeding/run"
 
 configDotEnvFile()//multi-file
 
