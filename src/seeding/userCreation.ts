@@ -1,7 +1,7 @@
 import axios from 'axios'
 import { getRandomIntInclusive } from '../../helpers/numeric'
 import { configDotEnvFile, Env } from '../../config/dotenv'
-import process from 'node:process'
+import * as process from 'node:process'
 
 configDotEnvFile()
 if (!Env.isSeedModeOn()) {
@@ -166,10 +166,11 @@ async function createAndPlay(name: string) {
 ;(async () => {
     // FAST:
     await Promise.all(names.map((name) => createAndPlay(name)))
-    // //Better LOGGING:
+    //Better LOGGING (if you want to undestand more):
     // for (let name of names) {
     //     await createAndPlay(name)
     // }
+    console.log("[ SEED ] ✅ USERS. On db:" + process.env.DB_PATH)
 })()
 
 // REFERENCES:
@@ -207,7 +208,7 @@ async function createAndPlay(name: string) {
 //     "answerIndex": "2"
 // }
 
-// asnwer:
+// answer:
 // {
 //     "isCorrect": true
 // }

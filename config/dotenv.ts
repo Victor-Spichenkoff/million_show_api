@@ -1,3 +1,4 @@
+import * as process from "node:process"
 import { resolve } from 'path'
 import { config as configDotenv } from 'dotenv'
 
@@ -25,5 +26,5 @@ export const Env = {
 
     isDev: () => process.env.NODE_ENV == "development",
 
-    isSeedModeOn: () => process.env.IS_SEED == "true",
+    isSeedModeOn: () => process.env.IS_SEED?.trim() == "true",
 }

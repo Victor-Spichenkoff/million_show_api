@@ -5,7 +5,7 @@ configDotEnvFile()
 import { INestApplication } from '@nestjs/common'
 import { setupTestApp } from 'src/test/test-setup'
 import { DataSource } from 'typeorm'
-import { seed } from 'src/seeding/run'
+import { handleSeedQuestions } from 'src/seeding/run'
 import * as request from 'supertest'
 import { getAuthTokenTest, testAuthData } from 'src/test/services/auth'
 import { matchServiceFactory } from 'src/test/services/match'
@@ -26,7 +26,7 @@ describe('Match game', () => {
         server = setupServer
 
         const dataSource = app.get(DataSource)
-        await seed(dataSource)
+        await handleSeedQuestions(dataSource)
 
         token = await getAuthTokenTest(server)
 

@@ -6,7 +6,7 @@ import { INestApplication } from '@nestjs/common'
 import { setupTestApp } from 'src/test/test-setup'
 import * as request from 'supertest'
 import {getAuthTokenTest, testAuthData} from 'src/test/services/auth'
-import { seed } from 'src/seeding/run'
+import { handleSeedQuestions } from 'src/seeding/run'
 import { DataSource } from 'typeorm'
 import { Question } from 'models/question.model'
 import { matchServiceFactory } from 'src/test/services/match'
@@ -24,7 +24,7 @@ describe('Match actions [lose, correct, stop]', () => {
         server = setupServer
 
         const dataSource = app.get(DataSource)
-        await seed(dataSource)
+        await handleSeedQuestions(dataSource)
 
         token = await getAuthTokenTest(server)
 

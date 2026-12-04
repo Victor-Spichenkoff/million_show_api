@@ -4,6 +4,7 @@ import {configDotEnvFile} from "./dotenv";
 import {Module} from "@nestjs/common";
 import {ConfigModule, ConfigService} from "@nestjs/config";
 
+configDotEnvFile()
 
 @Module({
   imports: [

@@ -6,7 +6,7 @@ import { INestApplication } from '@nestjs/common'
 import { setupTestApp } from 'src/test/test-setup'
 import * as request from 'supertest'
 import {testAuthData} from "src/test/services/auth";
-import {seed} from "src/seeding/run";
+import {handleSeedQuestions} from "src/seeding/run";
 import {DataSource} from "typeorm";
 
 describe('Match Start flow', () => {
@@ -21,7 +21,7 @@ describe('Match Start flow', () => {
         server = setupServer
 
         const dataSource = app.get(DataSource)
-        await  seed(dataSource)
+        await  handleSeedQuestions(dataSource)
 
         //create
         await request(server)
