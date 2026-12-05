@@ -1,6 +1,6 @@
 # Short exit
 - Using the error filter inside global/shortErrorFilter
-```
+```json
 {
   "message": "Password must be between 4 and 12 characters",
   "statusCode": 400,
@@ -9,8 +9,8 @@
 ```
 
 # Full exit
-
-```
+RFC9110
+```json
 {
   "statusCode": 400,
   "error": "Bad Request",

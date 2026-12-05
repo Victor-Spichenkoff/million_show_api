@@ -71,7 +71,7 @@ If you find any bug or has a suggestions, check the issues on GitHub: [issues](h
 
 
 
-
+---
 
 <h1>Million Show API</h1>
 <h2>Uma API documentada para ajudar desenvolvedores frontend</h2>
