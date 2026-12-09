@@ -29,6 +29,6 @@ Based on final prize:
 
 
 ## Time 
-- you finish in less than one minute, the prize are 450 points
+- you finish in less than one minute, the reward are 450 points
 - You must finish in less than 30 minutes to get some point by time
-- Apply only if you won.
+- Apply only if you won or stopped

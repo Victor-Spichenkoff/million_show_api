@@ -14,7 +14,7 @@ Suggestion: Use .http files to train e2e tests
 ---
 
 `test-setup.ts` -> Here, you will find the setup
-All tests should look like thi:
+All tests should look like this:
 ````ts
 // context
 let app: INestApplication

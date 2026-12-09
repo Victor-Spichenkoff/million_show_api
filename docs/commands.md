@@ -8,7 +8,7 @@ yarn dev
 
 ## Seed
 #### Seed Questions
-To add a pre 200 questions (half English and half Portuguese)
+To add a pre-build 200 questions (half English and half Portuguese)
 ```
 yarn seed-questions
 ```

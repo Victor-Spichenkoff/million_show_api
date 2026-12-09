@@ -231,7 +231,7 @@ export class MatchService {
         const newMatch = new Match()
         newMatch.user = user
         if(Env.isSeedModeOn()) {
-            console.log("SEED DATA CHANGE")
+            console.log("SEED MODE - MATCH DATE IS ARTIFICIAL")
             newMatch.startDate = seedRandomDate()
         }
 

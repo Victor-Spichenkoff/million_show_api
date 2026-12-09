@@ -1,7 +1,7 @@
 # DB
 There's 3 different SQLite DBs in here:
 - `dev.db` -> The version for development, already with most of the data you may need
-- `minimal.db` -> Another for version for development, but with less data, allowing you to run seeds ou test more by yourself
+- `minimal.db` -> Another for development, but with less data, allowing you to run seeds ou test more by yourself
 - `prod.db` -> More complete, you can use to test a more realistic environment
 
 ---
