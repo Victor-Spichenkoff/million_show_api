@@ -6,6 +6,7 @@
 <p>Is's an API build to help developers create their own frontends based on an already made backend.</p>
 <p>This API has everything documented and use <strong>swagger</strong> to help understand and create anything else</p>
 <p>You're free to clone an use it to build your own frontend, but you must give the credits explicit on the website/app. Use <strong>Victor Spichenkoff</strong></p>
+<p>If you’re familiar with **NestJS**, you’re in for a treat! There are 4 challenges for you to level up this API yourself. Check them out in `docs/challenges.md`</p>
 
 
 <h1>Run locally</h1>
@@ -81,6 +82,7 @@ If you find any bug or has a suggestions, check the issues on GitHub: [issues](h
 <p>É uma API desenvolvida para ajudar programadores a criarem seus próprios frontends com base em um backend já existente.</p>
 <p>Esta API possui toda a sua documentação e utiliza o <strong>swagger</strong> para facilitar o entendimento e permitir a criação de novas funcionalidades.</p>
 <p>Você está livre para clonar e utilizá-la para desenvolver seu próprio frontend, mas deve dar os devidos créditos de forma explícita no site/aplicativo. Utilize <strong>Victor Spichenkoff</strong></p>
+<p>Se você conhece **NestJS**, tem uma surpresa! 4 desafios para evoluir essa API você mesmo. Confira em `docs/challenges.md`</p>
 
 
 <h1>Executando localmente</h1>
