@@ -96,6 +96,10 @@ Clone o repositório (é preciso ter o `git` e `node` em seu PC)
 ```
 git clone https://github.com/Victor-Spichenkoff/million_show_api.git
 ```
+```
+cd ./million_show_api   
+```
+
 O projeto utiliza `yarn`, mas você também pode utilizar `npm`
 
 Instale as dependências
