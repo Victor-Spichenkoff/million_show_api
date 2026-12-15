@@ -128,7 +128,7 @@ Se encontrar algum bug ou tiver sugestões, consulte a seção de problemas no G
 </ul>
 
 <h1>Estrutura</h1>
-<p>Praticamente tudo relacionado a uma partida é gerenciado pelo controlador <strong>match</strong></p>
+<p>Praticamente tudo relacionado a uma partida é gerenciado pelo controller <strong>match</strong></p>
 <ul>
   <li>/match/start -> inicia uma partida. A operação será bloqueada caso o jogador ainda não tenha finalizado outra partida</li>
   <li>/match/next -> retorna a próxima pergunta</li>
